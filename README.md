@@ -4,12 +4,12 @@
 
   **Engenharia • Segurança • Infraestrutura**
 
-![Status](https://img.shields.io/website?url=https%3A%2F%2Fmayradev.me&up_message=online&style=flat-square)
+![Status](https://img.shields.io/website?url=https%3A%2F%2Fmayradev.dev&up_message=online&style=flat-square)
 ![Nginx](https://img.shields.io/badge/Nginx-Hardened-green?logo=nginx&style=flat-square)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-%20DNS-orange?logo=cloudflare&style=flat-square)
 ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%20VPS-blue?logo=digitalocean&style=flat-square)
 
-<p><a href="https://mayradev.me"><strong>Visite o site</strong></a>
+<p><a href="https://mayradev.dev"><strong>Visite o site</strong></a>
 </div>
 
 Este projeto migra a segunda versão do portfólio que utilizava docker multi-stage para fins de aprendizado. Esta versão simplifica o processo utilizando o deploy dos arquivos estáticos pela pipeline automatizada no GitHub Actions.
