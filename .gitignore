@@ -12,6 +12,8 @@ dist-ssr
 *.local
 
 .env
+*.pem
+*.key
 
 .vscode/*
 !.vscode/extensions.json
